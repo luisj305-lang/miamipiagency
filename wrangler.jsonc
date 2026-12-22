@@ -7,7 +7,8 @@
     "not_found_handling": "404-page",
     "binding": "ASSETS",
     "run_worker_first": [
-      "/api/reception-faq"
+      "/api/reception-faq",
+      "/api/contact"
     ]
   },
   "main": "_tools/reception-worker.mjs",
@@ -15,7 +16,8 @@
     "binding": "AI"
   },
   "vars": {
-    "RECEPTION_AI_ENABLED": "false"
+    "RECEPTION_AI_ENABLED": "false",
+    "CONTACT_ENABLED": "false"
   },
   "ratelimits": [
     {
@@ -23,6 +25,14 @@
       "namespace_id": "26122201",
       "simple": {
         "limit": 4,
+        "period": 60
+      }
+    },
+    {
+      "name": "CONTACT_RATE_LIMIT",
+      "namespace_id": "26122202",
+      "simple": {
+        "limit": 3,
         "period": 60
       }
     }
