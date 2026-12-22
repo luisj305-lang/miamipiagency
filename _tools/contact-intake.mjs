@@ -16,8 +16,9 @@ export async function handleIntake(request,env){
  const name=trim(raw.name,80), email=trim(raw.email,120), phone=trim(raw.phone,35);
  if(!name||(!email&&!phone)||(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))||(phone&&!/^[+0-9() .-]{6,35}$/.test(phone))||!categories.has(raw.service)||!areas.has(raw.area)||!timing.has(raw.timing)||!['es','en'].includes(raw.lang))return json({error:'Please check the required fields.'},400);
  if(/[\r\n]/.test(name+email+phone))return json({error:'Invalid contact information'},400);
+ if(env.CONTACT_TEST_MODE==='true' && (name!=='TEST DOTA'||email!=='test@example.com'||phone))return json({error:'This preview only accepts a fictitious test.'},403);
  const id=crypto.randomUUID();
- const message='Reference: '+id+'\nService: '+raw.service+'\nArea: '+raw.area+'\nUrgency: '+raw.timing+'\nLanguage: '+raw.lang+'\nName: '+name+'\nEmail: '+(email||'not supplied')+'\nPhone: '+(phone||'not supplied')+'\nConsent: yes. No case details collected.';
+ const message=(env.CONTACT_TEST_MODE==='true'?'PRUEBA AUTORIZADA DE TRANSPORTE; NO RESPONDER.\n':'')+'Reference: '+id+'\nService: '+raw.service+'\nArea: '+raw.area+'\nUrgency: '+raw.timing+'\nLanguage: '+raw.lang+'\nName: '+name+'\nEmail: '+(email||'not supplied')+'\nPhone: '+(phone||'not supplied')+'\nConsent: yes. No case details collected.';
  try {const sent=await env.LEADS.send({to:env.LEAD_DESTINATION,from:env.LEAD_FROM,subject:'Nueva consulta - Miami PI Agency',text:message});if(!sent?.messageId)return json({error:'We could not confirm delivery. Please call the agency.'},502);return json({ok:true,reference:id});}
  catch{return json({error:'We could not confirm delivery. Please call the agency.'},502);}
 }
