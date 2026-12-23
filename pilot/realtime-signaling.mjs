@@ -6,6 +6,18 @@ export const VOICE_INSTRUCTIONS = 'You are the virtual AI assistant for Miami PI
 export function sessionConfig() {
   return {type:'realtime',model:VOICE_MODEL,instructions:VOICE_INSTRUCTIONS,audio:{output:{voice:'marin'}},reasoning:{effort:'low'}};
 }
+export function callIdFromLocation(location) {
+  const value=new URL(location,'https://api.openai.com');
+  const match=value.pathname.match(/^\/v1\/realtime\/calls\/([A-Za-z0-9_-]+)$/);
+  if(value.origin!=='https://api.openai.com'||!match||value.search||value.hash) throw Error('Invalid provider call reference');
+  return match[1];
+}
+export async function hangUp(callId,apiKey,fetcher=fetch) {
+  if(!/^[A-Za-z0-9_-]+$/.test(callId)||!apiKey)throw Error('Invalid call reference');
+  const response=await fetcher('https://api.openai.com/v1/realtime/calls/'+callId+'/hangup',{method:'POST',headers:{Authorization:'Bearer '+apiKey},signal:AbortSignal.timeout(10000)});
+  if(!response.ok)throw Error('Provider hangup not confirmed');
+  return true;
+}
 export async function exchangeOffer({offer,apiKey,safetyIdentifier}, {reserveOne,registerCall,fetcher=fetch}) {
   if(typeof offer!=='string'||offer.length>50000||!offer.startsWith('v=0')) throw Error('Invalid SDP offer');
   if(!apiKey || !safetyIdentifier || safetyIdentifier.length>128) throw Error('Server configuration missing');
@@ -18,10 +30,19 @@ export async function exchangeOffer({offer,apiKey,safetyIdentifier}, {reserveOne
   form.set('session',JSON.stringify(sessionConfig()));
   const response=await fetcher('https://api.openai.com/v1/realtime/calls',{method:'POST',headers:{Authorization:'Bearer '+apiKey,'OpenAI-Safety-Identifier':safetyIdentifier},body:form,signal:AbortSignal.timeout(15000)});
   if(!response.ok) throw Error('Provider signaling failed');
-  const answer=await response.text(),location=response.headers.get('Location');
-  if(!location||!answer.startsWith('v=0')) throw Error('Provider answer incomplete');
-  // Persist ID server-side and establish a verified provider-side termination guard.
-  // The calling app must implement that guard, not merely a browser countdown.
-  await registerCall({reservationId:reservation.id,location,seconds:60});
-  return {answer,maxSeconds:60};
+  const location=response.headers.get('Location');
+  if(!location)throw Error('Provider call reference missing; do not retry automatically');
+  const callId=callIdFromLocation(location);
+  try {
+    const answer=await response.text();
+    if(!answer.startsWith('v=0'))throw Error('Provider answer incomplete');
+    // Before sending any answer to the client, persist the call ID and set
+    // an independent server-side alarm. If that fails, stop the provider call.
+    const guard=await registerCall({reservationId:reservation.id,callId,seconds:60});
+    if(guard?.guarded!==true)throw Error('Duration guard not confirmed');
+    return {answer,maxSeconds:60};
+  } catch(error) {
+    await hangUp(callId,apiKey,fetcher);
+    throw error;
+  }
 }
