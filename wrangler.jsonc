@@ -4,6 +4,50 @@
   "assets": {
     "directory": "./",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
-  }
+    "not_found_handling": "404-page",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/reception-faq",
+      "/api/contact"
+    ]
+  },
+  "main": "_tools/reception-worker.mjs",
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "RECEPTION_AI_ENABLED": "false",
+    "CONTACT_ENABLED": "true",
+    "CONTACT_TEST_MODE": "true",
+    "LEAD_DESTINATION": "luisj305@gmail.com",
+    "LEAD_FROM": "formulario@recepcion.miamipiagency.com"
+  },
+  "ratelimits": [
+    {
+      "name": "RECEPTION_RATE_LIMIT",
+      "namespace_id": "26122201",
+      "simple": {
+        "limit": 4,
+        "period": 60
+      }
+    },
+    {
+      "name": "CONTACT_RATE_LIMIT",
+      "namespace_id": "26122202",
+      "simple": {
+        "limit": 3,
+        "period": 60
+      }
+    }
+  ],
+  "preview_urls": true,
+  "send_email": [
+    {
+      "name": "LEADS",
+      "destination_address": "luisj305@gmail.com",
+      "allowed_sender_addresses": [
+        "formulario@recepcion.miamipiagency.com"
+      ]
+    }
+  ]
 }
