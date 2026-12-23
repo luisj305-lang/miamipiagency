@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {sessionConfig,exchangeOffer,hangUp,callIdFromLocation} from './realtime-signaling.mjs';
+assert.equal(sessionConfig().model,'gpt-realtime-2.1');
+assert.equal(callIdFromLocation('/v1/realtime/calls/rtc_test'),'rtc_test');
+assert.throws(()=>callIdFromLocation('https://example.org/v1/realtime/calls/rtc_test'));
+let seen=[],registered=false;
+const stub=async (url,opts)=>{seen.push({url,opts});return url.endsWith('/hangup')?{ok:true}:{ok:true,headers:{get:()=>'/v1/realtime/calls/rtc_test'},text:async()=>'v=0\r\n'};};
+const input={offer:'v=0\r\n',apiKey:'fake-key',safetyIdentifier:'fake-user'};
+const result=await exchangeOffer(input,{reserveOne:async()=>({id:'once'}),registerCall:async c=>{registered=c.seconds===60&&c.callId==='rtc_test';return {guarded:true}},fetcher:stub});
+assert.ok(result.maxSeconds===60&&registered);assert.ok(!JSON.stringify(result).includes('fake-key'));
+await assert.rejects(exchangeOffer(input,{reserveOne:async()=>({id:'once'}),registerCall:async()=>({guarded:false}),fetcher:stub}));assert.ok(seen.at(-1).url.endsWith('/hangup'));
+const n=seen.length;await assert.rejects(exchangeOffer(input,{reserveOne:async()=>null,registerCall:async()=>({guarded:true}),fetcher:stub}));assert.equal(seen.length,n);
+console.log('7 assertions passed: provider ID, guard, secrecy, blocked unauthorized calls, hangup. Mock only.');
