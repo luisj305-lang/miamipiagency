@@ -1,0 +1,84 @@
+[
+  {
+    "title": "Construction Site Theft Investigation: What to Document",
+    "slug": "construction-site-theft-investigation",
+    "description": "Learn what a construction site theft investigation documents, how to preserve records for missing equipment, and when to hire a licensed investigator.",
+    "date": "2026-12-28",
+    "iso": "2026-12-28T09:27:00-05:00",
+    "image": "https://miamipiagency.com/wp-content/uploads/2026/12/construction-site-theft-investigation-hero.webp",
+    "header_image": "https://miamipiagency.com/wp-content/uploads/2026/12/construction-site-theft-investigation-hero.webp",
+    "image_width": 1600,
+    "image_height": 900,
+    "seo_primary_keyword": "construction site theft investigation",
+    "seo_search_intent": "Commercial evaluation with incident-response overlap: U.S. contractors, rental equipment owners, insurers, and counsel considering independent investigation of a missing jobsite asset.",
+    "seo_secondary_keywords": [
+      "construction equipment theft",
+      "construction site theft incident report",
+      "construction site theft insurance claim",
+      "stolen equipment investigator",
+      "jobsite theft investigator",
+      "equipment serial number",
+      "rental equipment records",
+      "security camera footage retrieval"
+    ],
+    "seo_questions": [
+      "What evidence do you need to prove theft?",
+      "Who is responsible for theft on a construction site?",
+      "How do you verify which machine or attachment is missing?",
+      "When is a stolen equipment investigator worth hiring?"
+    ],
+    "seo_sources": [
+      {
+        "type": "Live Google U.S.-parameter results",
+        "url": "https://www.google.com/search?q=construction+site+theft+investigation&hl=en&gl=us&pws=0",
+        "observation": "December 28, 2026. Levelset and AMPLock appeared alongside incident coverage. People Also Ask displayed the first two questions in seo_questions. No separate Related searches module was visible; other FAQ questions are editorial. The mix of results indicates informational overlap, not measured search volume."
+      },
+      {
+        "type": "Live Google autocomplete",
+        "url": "https://www.google.com/search?q=construction+site+theft+investigation&hl=en&gl=us&pws=0",
+        "observation": "The Google search box shown for the seed construction site theft suggested construction site theft prevention, statistics, incident report, insurance, building site theft, and job site theft. The separate suggest endpoint was browser-blocked; suggestions came directly from the live search UI."
+      },
+      {
+        "type": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?geo=US&q=construction%20site%20theft%20investigation",
+        "observation": "U.S. web search, past 12 months. Insufficient data in time, subregion and related-query panels; no volume or trend direction claimed."
+      },
+      {
+        "type": "Ranking editorial page",
+        "url": "https://www.levelset.com/news/rising-construction-site-theft-costing-contractors/",
+        "observation": "Mainly addresses prevention and operational disruption; this article addresses incident documentation. Historical statistics were not used."
+      },
+      {
+        "type": "Ranking prevention page",
+        "url": "https://www.amplock.com/blogs/news/construction-site-theft",
+        "observation": "Prevention guide appeared in the Google results; the result snippet discussed incident documentation. Page content availability varies; not a factual source for the article."
+      },
+      {
+        "type": "Specialist investigation provider",
+        "url": "https://303alpha.com/construction-theft/",
+        "observation": "Dedicated service offering supports a commercial interpretation; competing cost and recovery claims not used."
+      },
+      {
+        "type": "Police reporting form",
+        "url": "https://www.prospertx.gov/DocumentCenter/View/178/Construction-Theft-Report-Form-PDF",
+        "observation": "Provides jurisdiction-specific example of a construction theft report with item descriptions, serial numbers and values."
+      },
+      {
+        "type": "Police inventory guidance",
+        "url": "https://www.tampa.gov/police/crime-prevention/operation-inventory",
+        "observation": "Describes recording equipment identifiers and photographing property without serial numbers."
+      },
+      {
+        "type": "Official evidence guidance",
+        "url": "https://www.nist.gov/publications/digital-evidence-preservation-considerations-evidence-handlers",
+        "observation": "Supports preserving source files and recording their handling."
+      },
+      {
+        "type": "Primary industry guidance",
+        "url": "https://www.nicb.org/sites/default/files/2022-10/Property%20Claim%20Investigation%20Guide.pdf#page=28",
+        "observation": "NICB property claim guide discusses fact gathering in theft investigations; not coverage advice."
+      }
+    ],
+    "html": "<p>A construction site theft investigation starts by distinguishing a missing item from a confirmed unauthorized removal. An excavator missing at shift change might have been collected by its rental company, moved by a subcontractor, or stolen. Contractors, equipment owners, insurers, and attorneys can use the same starting point: identify the exact unit, establish when it was last confirmed on site, and preserve records that could verify what happened.</p>\n<h2>What should a construction site theft investigation document first?</h2>\n<p>If a theft appears to be in progress or people are in danger, call 911 from a safe place. Do not confront anyone or attempt to recover equipment yourself. For a loss discovered later, contact the responding law enforcement agency through its non-emergency reporting channel. Keep people clear of damage that may be relevant and follow responders’ directions about the scene. Log the discovery time separately from the last confirmed sighting: those are the ends of a working time window, not an exact theft time.</p>\n<p>Give one person responsibility for the construction site theft incident report. Record the project address and entrance, the person who noticed the loss, and the last source that places the asset on site. For each item, list the manufacturer, model, serial or product identification number, and the source of those identifiers. Add photos, ownership or rental records, and any separate identifier for an attachment or trailer. The <a href=\"https://www.prospertx.gov/DocumentCenter/View/178/Construction-Theft-Report-Form-PDF\">Prosper Police Department’s construction theft report form</a> is an example of how a police agency organizes loss details; use the form or process supplied by your own responding agency.</p>\n<h2>What evidence do you need to prove theft?</h2>\n<p>Start by documenting three facts: which property is missing, where and when it was last verified, and whether anyone authorized the movement. Useful evidence includes original gate video, signed handoff records, dispatch tickets, and firsthand witness accounts. A familiar pickup truck seen at the gate is a lead, not evidence that its driver took a specific item. An unrecorded move can be a paperwork gap rather than theft. The investigator documents the facts and their limits; counsel can assess what they mean for a claim or case.</p>\n<p>Ask authorized camera custodians to preserve the relevant time window and a margin before and after it. Note the recorder’s time zone or any known clock offset. Keep the original export and log who supplied it, when, and what it includes. A phone recording of a playback screen can help explain a lead, but should not replace the source file when an authorized export is available. See <a href=\"https://www.nist.gov/publications/digital-evidence-preservation-considerations-evidence-handlers\">NIST’s digital evidence preservation guidance</a> or our guide to <a href=\"/security-camera-footage-retrieval/\">security camera footage retrieval</a>.</p>\n<h2>Who is responsible for theft on a construction site?</h2>\n<p>There isn’t a universal answer. The person who removed property, the party responsible for its custody, and the party that may have to report or pay for a loss are separate questions. For example, a general contractor might manage the gate while a subcontractor rents and operates the equipment. The contract, rental agreement, policy, and actual handoffs can differ. An investigator can document who signed for the unit and who approved its movement. Ask counsel and the insurer to interpret the agreements or determine whether any coverage applies.</p>\n<h2>How do you verify which machine or attachment is missing?</h2>\n<p>Match the identifier on the rental delivery paperwork to a dated photo, inspection sheet, or other record for that exact machine. Don’t substitute the fleet nickname or an estimate for an identifier you haven’t verified. Enter attachments separately. If the missing item is unmarked, note distinctive repairs or other individual details and label the identification as provisional. The <a href=\"https://www.tampa.gov/police/crime-prevention/operation-inventory\">City of Tampa Police Department’s inventory guidance</a> recommends recording identifying details and taking photos of items without serial numbers.</p>\n<p>Suppose the project log lists two rented lifts under the same model, one vendor ticket shows a pickup at 5:10 p.m., and the crew reports a missing lift the next morning. Compare the serial number on the pickup ticket with those on both delivery records. If the pickup record shows only the model, ask the rental company for a unit-specific dispatch record. Report the gap as unresolved if no source ties the pickup to a particular lift.</p>\n<h2>When is a stolen equipment investigator worth hiring?</h2>\n<p>Consider a limited first phase when the loss is material and facts are scattered across multiple subcontractors, rental vendors, or camera owners. Ask for a written scope covering two or three clear questions, who can authorize access, and what the investigator will deliver before further work is approved. A jobsite theft investigator can reconcile records, conduct authorized <a href=\"/witness-interview-services/\">witness interviews</a>, and document leads for the assigned officer. Private fieldwork does not replace police and does not authorize entry onto another property, access to restricted databases, or the seizure of equipment.</p>\n<p>For a construction site theft insurance claim, ask your carrier what documents it needs and where to send supplements. Keep the incident report, invoices or rental agreements, photos, source files, and the police report number together. Separate the documented value of an item from estimated replacement costs or downtime. The <a href=\"https://www.nicb.org/sites/default/files/2022-10/Property%20Claim%20Investigation%20Guide.pdf#page=28\">National Insurance Crime Bureau’s property claim guide</a> discusses theft investigation as a combination of scene work and follow-up; it isn’t a statement of what any particular policy covers.</p>\n<h2>Request a Confidential Construction Site Theft Consultation</h2>\n<p><a href=\"/contact-us/\">Request a confidential consultation</a> with the project location, discovery date, property type, and one question you need answered. If the issue is false billing or a disputed change order rather than a missing asset, see our <a href=\"/construction-fraud-investigation-services/\">construction fraud investigation guide</a>. Miami PI Agency is a licensed Florida private investigative agency. Fieldwork outside Florida is performed by investigators licensed in the state where the activity occurs. This article offers general information, not legal advice.</p>"
+  }
+]
