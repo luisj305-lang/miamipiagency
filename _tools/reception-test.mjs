@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import worker from './reception-worker.mjs';
+let n=0;
+let env={RECEPTION_AI_ENABLED:'true',RECEPTION_RATE_LIMIT:{limit:async()=>({success:true})},AI:{run:async()=>{n++;return{response:'Hola, ¿en qué puedo ayudarle?'}}},ASSETS:{fetch:async()=>new Response('asset')}};
+const ask=(payload,headers={},overrides={})=>worker.fetch(new Request('https://example.test/api/reception-faq',{method:'POST',headers:{origin:'https://example.test','content-type':'application/json','cf-connecting-ip':'192.0.2.1',...headers},body:JSON.stringify(payload)}),{...env,...overrides});
+assert.equal((await ask({question:'precios',language:'es'},{},{RECEPTION_AI_ENABLED:'false'})).status,503);
+assert.equal((await ask({question:'precios',language:'es'},{origin:'https://else.test'})).status,403);
+assert.equal((await ask({question:'email foo@bar.test',language:'es'})).status,400);
+assert.equal((await ask({question:'precios',language:'es'},{},{RECEPTION_RATE_LIMIT:{limit:async()=>({success:false})}})).status,429);
+assert.equal(n,0);
+assert.equal((await ask({question:'precios',language:'es'})).status,200);
+assert.equal(n,1);
+assert.equal(await (await worker.fetch(new Request('https://example.test/'),env)).text(),'asset');
+console.log('6 cases pass: disabled, cross-origin, personal contact info, rate limit, simulated AI and static asset delegation');
