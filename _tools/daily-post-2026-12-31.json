@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Business Email Compromise Investigation: What to Save",
+    "slug": "business-email-compromise-investigation",
+    "description": "Learn what to preserve in a business email compromise investigation, when to contact the bank, and how to document a disputed vendor payment for review.",
+    "date": "2026-12-31",
+    "iso": "2026-12-31T09:28:00-05:00",
+    "image": "https://miamipiagency.com/wp-content/uploads/2026/12/business-email-compromise-investigation-hero.webp",
+    "header_image": "https://miamipiagency.com/wp-content/uploads/2026/12/business-email-compromise-investigation-hero.webp",
+    "image_width": 1600,
+    "image_height": 900,
+    "seo_primary_keyword": "business email compromise investigation",
+    "seo_search_intent": "Commercial evaluation of independent, authorized fact gathering by U.S. controllers, law firms, insurers and business owners after suspected vendor payment diversion.",
+    "seo_secondary_keywords": [
+      "business email compromise investigation checklist",
+      "business email compromise reporting",
+      "vendor payment diversion",
+      "invoice fraud investigation",
+      "transaction reference",
+      "email evidence preservation",
+      "disputed bank change",
+      "forensic email investigation"
+    ],
+    "seo_questions": [
+      "What is a common red flag of business email compromise?",
+      "Is there a way to tell if your email has been compromised?",
+      "What evidence should you preserve after suspected payment diversion?",
+      "When should you hire help with a diverted-payment investigation?"
+    ],
+    "seo_sources": [
+      {
+        "type": "Live Google U.S.-parameter search",
+        "url": "https://www.google.com/search?q=business+email+compromise+investigation&hl=en&gl=us&pws=0",
+        "observation": "December 31, 2026: FBI, PacketWatch and other security providers appeared. The first two SEO questions appeared in People Also Ask; other questions are editorial. Related searches included investigation example, examples of business email compromise and supply chain business email compromise. Commercial evaluation is inferred; not a measured demand statement."
+      },
+      {
+        "type": "Google autocomplete",
+        "url": "https://www.google.com/search?q=business+email+compromise+investigation&hl=en&gl=us&pws=0",
+        "observation": "The seed business email compromise investigat showed investigation, investigation checklist, reporting, examples and incidents."
+      },
+      {
+        "type": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?geo=US&hl=en&q=business%20email%20compromise%20investigation",
+        "observation": "U.S. web search, past 12 months. Time-series, subregion and related-query panels indicated insufficient data. No volume or growth claim."
+      },
+      {
+        "type": "Ranking forensic services provider",
+        "url": "https://packetwatch.com/solutions/business-email-compromise-forensic-investigation",
+        "observation": "Organic and sponsored presence. Provider describes technical forensics; this guide focuses on records and interviews without promising that service."
+      },
+      {
+        "type": "Federal source",
+        "url": "https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/business-email-compromise",
+        "observation": "Supports warning signs and independent verification using trusted contact details."
+      },
+      {
+        "type": "Federal reporting source",
+        "url": "https://www.ic3.gov/CrimeInfo/BEC",
+        "observation": "Supports prompt contact with originating bank, recall or reversal request, and reporting."
+      },
+      {
+        "type": "Primary software vendor guidance",
+        "url": "https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account",
+        "observation": "Confirms security team role and authorized review of account activity. No offensive instructions."
+      },
+      {
+        "type": "Federal evidence guidance",
+        "url": "https://www.nist.gov/publications/digital-evidence-preservation-considerations-evidence-handlers",
+        "observation": "Supports digital evidence preservation and provenance recordkeeping."
+      }
+    ],
+    "html": "<p>A business email compromise investigation starts by separating three questions: What payment instructions did your team receive, where did the money go, and is there evidence that a mailbox was accessed? You may need the bank, your IT team, and an investigator at the same time. A bank can act on the transfer; an authorized security team can address account risk; an investigator can reconcile the records for counsel, the insurer, or management. Do not wait for a complete report before calling the bank.</p>\n<h2>Business email compromise investigation checklist: Start with the payment</h2>\n<p>If a payment was sent, contact the originating financial institution immediately using a verified number. The <a href=\"https://www.ic3.gov/CrimeInfo/BEC\">FBI’s Internet Crime Complaint Center (IC3)</a> recommends requesting a recall or reversal and asking the bank about any required documents. File a complaint through IC3 promptly. Keep your bank’s case number, note the person or team you spoke to, and record what they said the next step would be. Reporting does not guarantee a freeze, a reversal, or recovery.</p>\n<p>Notify your authorized IT or security team using a trusted channel. If a vendor is involved, contact them through a phone number already on file, not one in the disputed message. Ask their authorized representative to confirm whether the company requested a change and when they first noticed the missing payment. Do not ask them to send bank details over ordinary email. If a payment is still pending, alert the person authorized to pause it and confirm its status with the bank.</p>\n<h2>What is a common red flag of business email compromise?</h2>\n<p>An unexpected change to payment instructions is a common warning sign, especially if it comes with pressure to pay before the change can be independently verified. The <a href=\"https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/business-email-compromise\">FBI’s business email compromise guidance</a> recommends verifying changes through a known phone number or another trusted channel. A familiar company name, invoice number, or signature does not confirm that the new destination account was authorized.</p>\n<p>Consider a company that receives a disputed bank change on Monday and sends a payment on Tuesday. A supplier calls about the unpaid invoice on Thursday. Keep those as three distinct events. Preserve the record of the payment, the original message, and the supplier’s independent confirmation. That evidence can establish what the teams saw and did without assuming who sent the message or how it reached the recipient.</p>\n<h2>Is there a way to tell if your email has been compromised?</h2>\n<p>A disputed email alone does not establish account access. Ask the authorized email administrator or forensic specialist to review the available account evidence. Unexpected sent messages or sign-in alerts can warrant review, but they need context. <a href=\"https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account\">Microsoft’s guidance for compromised Microsoft 365 accounts</a> describes indicators and tools for authorized administrators. In an investigation report, distinguish confirmed account activity from an impersonation concern and from gaps where the available records cannot answer the question.</p>\n<h2>What evidence should you preserve after suspected payment diversion?</h2>\n<ul>\n<li><strong>Email evidence:</strong> Ask authorized staff to preserve the original message and available headers and attachments without opening unfamiliar links or attachments. Save screenshots as supplemental context, not as a substitute for the original. Use a secure channel approved by your organization to share evidence.</li>\n<li><strong>Payment evidence:</strong> Retain the confirmation, transaction reference, invoice number, value, currency, and date. Keep a restricted original and use redacted copies when a reader does not need full account details.</li>\n<li><strong>Approval evidence:</strong> Preserve the vendor record before and after the change, any approval ticket, the callback record, and the policy in force at the time. Record which system produced each timestamp and the time zone it uses.</li>\n<li><strong>Response evidence:</strong> Log bank contact, complaint reference, and material updates. Ask security staff to preserve relevant logs alongside containment, not to delay action while gathering a perfect record.</li>\n</ul>\n<p>Maintain a short evidence index with the source, collector, date received, and any gaps. The <a href=\"https://www.nist.gov/publications/digital-evidence-preservation-considerations-evidence-handlers\">NIST digital evidence preservation guide</a> explains why preserving digital material and documenting its handling are distinct tasks. Avoid rewriting the incident timeline to make times line up. An approval entered Tuesday can document a conversation from Monday; both events may matter.</p>\n<p>In a multi-entity business, also verify which legal entity paid and which entity issued the invoice. A payment can appear under a parent company while a subsidiary kept the approval record. List both sources, and note who can confirm that the records refer to the same obligation.</p>\n<h2>When should you hire help with a diverted-payment investigation?</h2>\n<p>Consider independent fact gathering when the bank, vendors, finance staff, and technical responders hold different parts of the record. Define an initial question, such as whether the disputed bank change was approved using the procedure in place at the time. Request a chronology, an evidence index, and a short list of open issues. Agree who can authorize interviews and record requests. A private investigator cannot compel a bank to disclose records, recover funds by demand, access another party’s mailbox, or make a legal or coverage determination.</p>\n<p>If the evidence suggests a broader issue with invoices or vendor approvals, our <a href=\"/vendor-fraud-investigation/\">vendor fraud investigation guide</a> covers that separate scope. For counsel already working with a technical incident response team, <a href=\"/litigation-support/\">litigation support</a> can help organize transaction records and witness accounts without duplicating the specialist’s work.</p>\n<h2>Request a Confidential Business Email Compromise Investigation Consultation</h2>\n<p>After notifying the bank if money was sent, <a href=\"/contact-us/\">request a confidential consultation</a> with the date, payment type, and fact you need verified. Do not include credentials, original email attachments, or full bank account numbers in the initial inquiry. Miami PI Agency is a licensed Florida private investigative agency. Fieldwork outside Florida is performed by investigators licensed in the state where the activity occurs. This article provides general information, not legal advice.</p>"
+  }
+]
